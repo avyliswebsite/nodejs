@@ -1,0 +1,6 @@
+node_modules/
+console.log
+stderr.log
+test-db.js
+.env
+tmp/
